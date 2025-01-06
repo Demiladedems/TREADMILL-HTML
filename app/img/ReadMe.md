@@ -1,1 +1,1 @@
-This folder will contain CSS assets for the app.
+This folder will contain image assets for the app.
